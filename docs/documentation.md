@@ -34,7 +34,7 @@ Before analysis, the datasets were cleaned to ensure data quality and consistenc
 - Relevant columns were retained for analysis, including job title, company, and cleaned job role.
 
 ### Skills Data
-- No missing values were present.
+- 5 rows with no skill value were dropped during cleaning.
 - Duplicate skill rows were not fully removed: one posting can match several normalized skill labels, so the counts in the original outputs are skill mentions (rows), not distinct postings. See the 'Findings and data correction' section of the README and src/skills_by_role_v2.py for the corrected distinct-posting analysis.
 
 ---

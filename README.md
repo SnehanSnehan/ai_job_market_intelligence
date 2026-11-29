@@ -143,7 +143,7 @@ What was corrected:
 - Skill normalization used substring matching, so "nosql" counted as SQL and "ml" matched html and xml.
 - Role tables used exact titles only, so they had samples of 150, 128 and 49 postings.
 
-The notebook, dashboard and the images in docs/ and plots/ were produced with the original counting and show skill-row counts; they are kept as the original record. Older CSVs (top_skills_overall.csv, top_skills_by_role.csv, skill_recommendations.csv) also hold row counts.
+The notebook, dashboard and the images in docs/ and plots/, as well as Figure_1.png (repo root), were produced with the original counting and show skill-row counts; they are kept as the original record. Older CSVs (top_skills_overall.csv, top_skills_by_role.csv, skill_recommendations.csv) also hold row counts.
 
 `src/skills_by_role_v2.py` is the corrected analysis and writes `data/top_skills_by_role_v2.csv`.
 

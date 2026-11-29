@@ -10,7 +10,16 @@ INSIGHTS_DIR.mkdir(exist_ok=True)
 top_overall = pd.read_csv(DATA_DIR / "top_skills_overall.csv")
 top_by_role = pd.read_csv(DATA_DIR / "top_skills_by_role.csv")
 
-insights = []
+CORRECTION_NOTE = (
+    "NOTE (corrected): the counts below are rows in the skills table, not distinct postings. "
+    "One posting can match several skill labels, so these counts overstate demand. "
+    "Corrected distinct-posting figures: SQL appears in 5,597 of 12,217 postings (45.8%). "
+    "See data/top_skills_by_role_v2.csv and src/skills_by_role_v2.py. "
+    "The role-wise counts below come from exact-title subsets of only 150, 128 and 49 postings, "
+    "so they are not comparable to the overall list."
+)
+
+insights = [CORRECTION_NOTE + "\n\n"]
 # Overall Market Insights
 insights.append("=== OVERALL AI JOB MARKET INSIGHTS ===\n")
 

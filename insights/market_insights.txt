@@ -18,27 +18,27 @@ Insight: Core programming (Python, SQL) and cloud platforms (AWS, Azure) dominat
 === ROLE-WISE SKILL INSIGHTS ===
 
 Role: Data Engineer
-- sql (210)
-- data engineering (200)
-- python (106)
-- aws (95)
-- azure (87)
+- sql (210 rows)
+- data engineering (200 rows)
+- python (106 rows)
+- aws (95 rows)
+- azure (87 rows)
 Insight: This role emphasizes both technical depth and domain-specific tools.
 
 Role: Data Scientist
-- machine learning (116)
-- python (108)
-- sql (98)
-- data science (76)
-- statistics (66)
+- machine learning (116 rows)
+- python (108 rows)
+- sql (98 rows)
+- data science (76 rows)
+- statistics (66 rows)
 Insight: This role emphasizes both technical depth and domain-specific tools.
 
 Role: Machine Learning Engineer
-- machine learning (86)
-- python (40)
-- tensorflow (31)
-- pytorch (26)
-- sql (25)
+- machine learning (86 rows)
+- python (40 rows)
+- tensorflow (31 rows)
+- pytorch (26 rows)
+- sql (25 rows)
 Insight: This role emphasizes both technical depth and domain-specific tools.
 
 === CAREER & LEARNING INSIGHTS ===
