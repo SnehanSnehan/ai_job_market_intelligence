@@ -72,10 +72,12 @@ st.markdown("---")
 st.subheader("🎯 Learning Recommendations")
 
 recommendations = []
-for idx, row in top20.iterrows():
+# top20 is sorted by demand, so `rank` is the skill's position within this role
+# (the DataFrame index is the row's position in the whole CSV, not its rank).
+for rank, (_, row) in enumerate(top20.iterrows()):
     skill = row['skill_normalized']
     if skill.lower() not in candidate_skills:
-        priority = "High" if idx < 5 else "Medium" if idx < 10 else "Low"
+        priority = "High" if rank < 5 else "Medium" if rank < 10 else "Low"
         recommendations.append({
             "Role": selected_role,
             "Recommended Skill": skill,
