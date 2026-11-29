@@ -24,6 +24,7 @@ role_skill_counts.columns = role_skill_counts.columns.str.strip()
 
 # 2. Header
 st.title("📊 AI Job Market Intelligence Dashboard")
+st.caption("Counts are skill mentions in the skills table, not distinct postings. Corrected distinct-posting figures are in the README.")
 st.markdown(
     "Analyze real job postings to understand **in-demand skills**, "
     "**market trends**, and **personalized learning paths**."
@@ -79,7 +80,7 @@ for idx, row in top20.iterrows():
             "Role": selected_role,
             "Recommended Skill": skill,
             "Priority": priority,
-            "Market Demand": row['count']
+            "Market Demand (skill mentions)": row['count']
         })
 
 if recommendations:
@@ -103,7 +104,7 @@ sns.barplot(
 )
 
 ax.set_title(f"Top 20 Skills for {selected_role}", fontsize=14)
-ax.set_xlabel("Job Postings Count")
+ax.set_xlabel("Skill mentions (rows, not distinct postings)")
 ax.set_ylabel("Skill")
 
 st.pyplot(fig)

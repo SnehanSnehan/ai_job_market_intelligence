@@ -58,7 +58,7 @@ sns.set_style("whitegrid")
 plt.figure(figsize=(10, 8))
 sns.barplot(x="count", y="skill_normalized", data=subset, palette="magma", dodge=False)
 plt.title(f"Top skills for {role_input.capitalize()}")
-plt.xlabel("Number of Job Postings")
+plt.xlabel("Skill mentions (rows)")
 plt.ylabel("Skill")
 
 plt.tight_layout()

@@ -18,7 +18,7 @@ top_10_overall = top_overall.head(10)
 
 insights.append("Top 10 most in-demand skills across AI jobs:\n")
 for _, row in top_10_overall.iterrows():
-    insights.append(f"- {row['skill']} ({row['count']} postings)\n")
+    insights.append(f"- {row['skill']} ({row['count']} skill rows)\n")
 
 insights.append(
     "\nInsight: Core programming (Python, SQL) and cloud platforms "
@@ -35,7 +35,7 @@ for role in roles:
     role_skills = top_by_role[top_by_role["job_title_clean"] == role].head(5)
 
     for _, row in role_skills.iterrows():
-        insights.append(f"- {row['skill_normalized']} ({row['count']})\n")
+        insights.append(f"- {row['skill_normalized']} ({row['count']} rows)\n")
 
     insights.append(
         "Insight: This role emphasizes both technical depth and domain-specific tools.\n"

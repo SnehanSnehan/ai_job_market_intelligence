@@ -35,9 +35,7 @@ Before analysis, the datasets were cleaned to ensure data quality and consistenc
 
 ### Skills Data
 - No missing values were present.
-- Duplicate skill entries were identified and handled during aggregation.
-
-This ensured reliable skill frequency calculations.
+- Duplicate skill rows were not fully removed: one posting can match several normalized skill labels, so the counts in the original outputs are skill mentions (rows), not distinct postings. See the 'Findings and data correction' section of the README and src/skills_by_role_v2.py for the corrected distinct-posting analysis.
 
 ---
 
@@ -59,7 +57,7 @@ The cleaned and normalized data was used to:
 
 - Identify top skills required for each job role
 - Calculate overall skill demand across all roles
-- Rank skills based on job posting frequency
+- Rank skills by frequency of skill mentions (rows); see the README correction for distinct-posting counts
 
 This analysis highlights the most valuable skills in the current job market.
 
