@@ -19,6 +19,7 @@ ai_job_market_intelligence/
 │   ├── app.py                    # Streamlit dashboard
 │   ├── generate_insights.py      # Skill aggregation logic
 │   ├── recommend_skills.py       # Learning recommendation logic
+│   ├── skills_by_role_v2.py      # Corrected skills-by-role analysis
 │   └── [additional Python modules]
 │
 ├── notebooks/
@@ -127,6 +128,22 @@ The project handles data in multiple stages:
 - **Cleaned Data**: Processed and normalized datasets ready for analysis
 - **Analysis Outputs**: CSV files containing aggregated insights (e.g., top_skills_by_role.csv)
 - **Visualizations**: Charts and plots saved in the plots directory
+
+## Findings and data correction
+
+Corrected findings, counting each posting once:
+
+- SQL appears in 45.8% of the 12,217 postings analysed.
+- Python appears in 40.8% of the 12,217 postings analysed.
+- SQL appears in 67.2% of data analyst postings (n = 1,888).
+
+What was corrected:
+
+- Counts were rows in the skills table rather than distinct postings.
+- Skill normalization used substring matching, so "nosql" counted as SQL and "ml" matched html and xml.
+- Role tables used exact titles only, so they had samples of 150, 128 and 49 postings.
+
+`src/skills_by_role_v2.py` is the corrected analysis and writes `data/top_skills_by_role_v2.csv`.
 
 ## Future Enhancements
 

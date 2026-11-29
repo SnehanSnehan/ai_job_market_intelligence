@@ -1,0 +1,51 @@
+role,skill,postings,role_postings,pct_of_role
+All postings,SQL,5597,12217,45.8
+All postings,Python,4986,12217,40.8
+All postings,Data analysis,4336,12217,35.5
+All postings,Communication,4175,12217,34.2
+All postings,Machine learning,3190,12217,26.1
+All postings,Data engineering,3181,12217,26.0
+All postings,AWS,2503,12217,20.5
+All postings,Data visualization,2286,12217,18.7
+All postings,Spark,1905,12217,15.6
+All postings,Tableau,1720,12217,14.1
+Data analyst,Data analysis,1528,1888,80.9
+Data analyst,SQL,1269,1888,67.2
+Data analyst,Data visualization,983,1888,52.1
+Data analyst,Communication,860,1888,45.6
+Data analyst,Python,859,1888,45.5
+Data analyst,Tableau,747,1888,39.6
+Data analyst,Power BI,658,1888,34.9
+Data analyst,Statistics,595,1888,31.5
+Data analyst,Excel,587,1888,31.1
+Data analyst,R,562,1888,29.8
+Data scientist,Python,692,810,85.4
+Data scientist,Machine learning,670,810,82.7
+Data scientist,Data science,546,810,67.4
+Data scientist,SQL,497,810,61.4
+Data scientist,Statistics,466,810,57.5
+Data scientist,R,394,810,48.6
+Data scientist,Data analysis,379,810,46.8
+Data scientist,Data visualization,312,810,38.5
+Data scientist,Communication,301,810,37.2
+Data scientist,Spark,223,810,27.5
+Data engineer,SQL,1421,1753,81.1
+Data engineer,Python,1355,1753,77.3
+Data engineer,Data engineering,1283,1753,73.2
+Data engineer,Spark,947,1753,54.0
+Data engineer,AWS,881,1753,50.3
+Data engineer,Java,662,1753,37.8
+Data engineer,Snowflake,655,1753,37.4
+Data engineer,Scala,635,1753,36.2
+Data engineer,Data warehousing,627,1753,35.8
+Data engineer,Azure,617,1753,35.2
+Machine learning engineer,Machine learning,459,465,98.7
+Machine learning engineer,Python,426,465,91.6
+Machine learning engineer,TensorFlow,335,465,72.0
+Machine learning engineer,PyTorch,259,465,55.7
+Machine learning engineer,AWS,225,465,48.4
+Machine learning engineer,Deep learning,182,465,39.1
+Machine learning engineer,GCP,152,465,32.7
+Machine learning engineer,Azure,148,465,31.8
+Machine learning engineer,Java,141,465,30.3
+Machine learning engineer,Spark,135,465,29.0

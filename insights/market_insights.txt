@@ -1,15 +1,17 @@
+NOTE (corrected): the counts below are rows in the skills table, not distinct postings. One posting can match several skill labels, so these counts overstate demand. Corrected distinct-posting figures: SQL appears in 5,597 of 12,217 postings (45.8%). See data/top_skills_by_role_v2.csv and src/skills_by_role_v2.py. The role-wise counts below come from exact-title subsets of only 150, 128 and 49 postings, so they are not comparable to the overall list.
+
 === OVERALL AI JOB MARKET INSIGHTS ===
 Top 10 most in-demand skills across AI jobs:
-- sql (9300 postings)
-- machine learning (5807 postings)
-- python (5210 postings)
-- data engineering (4619 postings)
-- aws (3586 postings)
-- data analysis (3293 postings)
-- azure (2705 postings)
-- communication (2506 postings)
-- data visualization (2330 postings)
-- spark (2233 postings)
+- sql (9300 skill rows)
+- machine learning (5807 skill rows)
+- python (5210 skill rows)
+- data engineering (4619 skill rows)
+- aws (3586 skill rows)
+- data analysis (3293 skill rows)
+- azure (2705 skill rows)
+- communication (2506 skill rows)
+- data visualization (2330 skill rows)
+- spark (2233 skill rows)
 
 Insight: Core programming (Python, SQL) and cloud platforms (AWS, Azure) dominate AI job requirements, indicating strong demand for production-ready AI professionals.
 
