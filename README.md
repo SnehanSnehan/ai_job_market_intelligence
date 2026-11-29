@@ -66,7 +66,7 @@ Follow these steps to run the project on your local machine:
 
 ### Prerequisites
 
-Ensure you have Python installed on your system (Python 3.8 or higher recommended).
+Ensure you have Python installed on your system (Python 3.11 or higher required).
 
 ### Installation and Execution
 
